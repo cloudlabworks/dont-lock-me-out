@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Don’t Lock Me Out!</title><link rel="icon" href="/key.svg"><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script></head>
+<body>
+<header><div class="bar"><div class="brand"><img src="/key.svg" alt="" width="39" height="39">Don’t Lock Me Out!</div><div class="top"><span id="mode">Local inventory</span><button id="help">How it works</button><button id="file">My data</button></div></div></header>
+<main><div class="title"><div><p class="kicker" id="day">HOUSEHOLD ACCESS</p><h1>Recovery overview</h1></div><button id="new" class="primary"><b>＋</b> Add service</button></div>
+<div id="notice" role="status"></div><div id="overview"></div>
+<section id="list" hidden><div class="tools"><div id="filters" aria-label="Filter records"></div><input id="search" type="search" aria-label="Search services" placeholder="Search services"></div>
+<div class="grid"><div class="cols tableHead"><span>Service</span><span>Recovery method</span><span>Next date</span><span>Check</span><span></span></div><div id="table"></div></div></section>
+<footer><span>Don’t Lock Me Out! &nbsp; / &nbsp; CloudLab Works</span><span>Self-reported checks · No accounts connected</span></footer></main>
+<dialog id="dialog" aria-labelledby="dialogTitle"><div class="modal"><div class="row"><p class="kicker" id="step"></p><button id="close" aria-label="Close" class="circle">×</button></div><h2 id="dialogTitle"></h2><div id="contents"></div><p id="error" role="alert"></p></div></dialog>
+</body></html>

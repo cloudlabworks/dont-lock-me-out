@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dont-lock-me-out"
+version = "0.1.0"
+description = "A local household recovery dashboard with a read-only MCP companion"
+authors = [{name = "CloudLab Works"}]
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = []
+keywords = ["household", "recovery", "inventory", "dashboard", "mcp"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=2.4.1,<3"]
+
+[project.urls]
+Source = "https://github.com/cloudlabworks/dont-lock-me-out"
+Issues = "https://github.com/cloudlabworks/dont-lock-me-out/issues"
+
+[project.scripts]
+dont-lock-me-out = "dont_lock_me_out.__main__:main"
+
+[tool.setuptools.package-data]
+dont_lock_me_out = ["static/*.html", "static/*.css", "static/*.js", "static/*.svg"]
