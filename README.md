@@ -4,11 +4,11 @@ What would you need first if you lost your phone? Make a short list of the servi
 
 The dashboard runs locally with Python 3.11 or newer and the standard library. The optional [MCP](https://modelcontextprotocol.io/) companion provides three read-only tools over standard input and output.
 
-![Fictional household with eight services and two checks needing attention](docs/demo.png)
+![Fictional household with eight services and two checks needing attention](https://raw.githubusercontent.com/cloudlabworks/dont-lock-me-out/v0.1.0/docs/demo.png)
 
 ## Try the fictional household
 
-With Python 3.11 or newer installed, download the release file `dont-lock-me-out.pyz` and run `python dont-lock-me-out.pyz --demo`. Omit `--demo` to begin with an empty inventory. Install the package below if you also want the MCP tools.
+With Python 3.11 or newer installed, download [dont-lock-me-out.pyz](https://github.com/cloudlabworks/dont-lock-me-out/releases/download/v0.1.0/dont-lock-me-out.pyz) and run `python dont-lock-me-out.pyz --demo`. Omit `--demo` to begin with an empty inventory. Install the package below if you also want the MCP tools.
 
 From this checkout, use a virtual environment.
 
@@ -83,3 +83,7 @@ By default the host sees opaque record references, categories, relationships, ch
 ## Verification
 
 Run `python -m unittest discover -s tests -v` after installation. With the optional extra installed, the tests also start an MCP subprocess and verify its tools using fictional records. No service credentials are needed.
+
+## License
+
+[MIT](https://github.com/cloudlabworks/dont-lock-me-out/blob/main/LICENSE) © 2026 CloudLab Works.
