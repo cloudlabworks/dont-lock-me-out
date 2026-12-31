@@ -8,20 +8,20 @@ The dashboard runs locally with Python 3.11 or newer and the standard library. T
 
 ## Try the fictional household
 
-With Python 3.11 or newer installed, download [dont-lock-me-out.pyz](https://github.com/cloudlabworks/dont-lock-me-out/releases/download/v0.1.0/dont-lock-me-out.pyz) and run `python dont-lock-me-out.pyz --demo`. Omit `--demo` to begin with an empty inventory. Install the package below if you also want the MCP tools.
-
-From this checkout, use a virtual environment.
+With Python 3.11 or newer, install [Don’t Lock Me Out! from PyPI](https://pypi.org/project/dont-lock-me-out/) in a virtual environment. On macOS or Linux, run these commands.
 
 ```sh
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install .
+python -m pip install dont-lock-me-out
 dont-lock-me-out --demo
 ```
 
-On Windows, activate with `.venv\Scripts\Activate.ps1` in PowerShell. With a downloaded wheel, replace the dot in the install command with the path to the wheel. No registration or provider keys are required.
+In Windows PowerShell, use `py -m venv .venv` and `.\.venv\Scripts\Activate.ps1` for the first two commands.
 
-The demo uses eight fictional records in memory. Stop with Ctrl+C. Run `dont-lock-me-out` without the demo flag to start your own empty inventory. Use `--no-browser` if you prefer to open the link yourself. Anyone with the session link on the same computer could read or change the inventory. Keep it out of screenshots and shared terminals.
+For a single-file demo, download [dont-lock-me-out.pyz](https://github.com/cloudlabworks/dont-lock-me-out/releases/download/v0.1.0/dont-lock-me-out.pyz) and run `python3 dont-lock-me-out.pyz --demo` (or `py dont-lock-me-out.pyz --demo` on Windows). No registration or provider keys are required.
+
+The demo uses eight fictional records in memory. Stop with Ctrl+C. Omit `--demo` from the command you ran to start your own empty inventory. Use `--no-browser` if you prefer to open the link yourself. Anyone with the session link on the same computer could read or change the inventory. Keep it out of screenshots and shared terminals.
 
 ## Make your first recovery plan
 
@@ -50,10 +50,10 @@ Use `--data-dir PATH` for a different private directory. Treat this information 
 
 ## Optional MCP tools
 
-Install the extra from the checkout in the same virtual environment.
+Install the optional extra in the same virtual environment.
 
 ```sh
-python -m pip install '.[mcp]'
+python -m pip install "dont-lock-me-out[mcp]"
 dont-lock-me-out mcp --demo
 ```
 
@@ -82,7 +82,7 @@ By default the host sees opaque record references, categories, relationships, ch
 
 ## Verification
 
-Run `python -m unittest discover -s tests -v` after installation. With the optional extra installed, the tests also start an MCP subprocess and verify its tools using fictional records. No service credentials are needed.
+From a source checkout, install with `python -m pip install .` or `python -m pip install ".[mcp]"` in a virtual environment. Run `python -m unittest discover -s tests -v`. With the optional extra installed, the tests also start an MCP subprocess and verify its tools using fictional records. No service credentials are needed.
 
 ## License
 
